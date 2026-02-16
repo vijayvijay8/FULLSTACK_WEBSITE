@@ -521,7 +521,7 @@
                         <div class="skill-item"><i class="fas fa-check"></i> JavaScript & TypeScript</div>
                         <div class="skill-item"><i class="fas fa-check"></i> React & Vue.js</div>
                         <div class="skill-item"><i class="fas fa-check"></i> Node.js & Express</div>
-                        <div class="skill-item"><i class="fas fa-check"></i> Python & Django</div>
+                        <div class="skill-item"><i class="fas fa-check"></i> Java</div>
                         <div class="skill-item"><i class="fas fa-check"></i> AWS & Cloud Architecture</div>
                         <div class="skill-item"><i class="fas fa-check"></i> UI/UX Design</div>
                     </div>
@@ -579,21 +579,21 @@
                         <i class="fas fa-envelope"></i>
                         <div>
                             <h3>Email</h3>
-                            <p>alex@example.com</p>
+                            <p>vijayvijay17173@gmail.com</p>
                         </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-phone"></i>
                         <div>
                             <h3>Phone</h3>
-                            <p>+1 (555) 123-4567</p>
+                            <p>+91 6385860456</p>
                         </div>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
                             <h3>Location</h3>
-                            <p>San Francisco, CA</p>
+                            <p>Tamil Nadu, India</p>
                         </div>
                     </div>
                     <div class="social-links">
@@ -623,7 +623,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2023 Alex Morgan. All rights reserved.</p>
+            <p>&copy; 2026 Vijay Portfolio. All rights reserved.</p>
         </div>
     </footer>
 
@@ -723,37 +723,33 @@
             }
         }
         
-        // 🔥 Fire Mouse Trail Effect
-// 🔥 Cinematic Fire Sparks from Mouse
+     
 document.addEventListener("mousemove", function(e) {
     createFireSparks(e.clientX, e.clientY);
 });
 
 function createFireSparks(x, y) {
 
-    const sparkCount = 5; // how many sparks per movement
+    const sparkCount = 5; 
 
     for (let i = 0; i < sparkCount; i++) {
 
         const spark = document.createElement("div");
         spark.classList.add("fire-spark");
 
-        // Random size
+   
         const size = Math.random() * 8 + 4;
         spark.style.width = size + "px";
         spark.style.height = size + "px";
 
-        // Random fire color
         const colors = ["#ffcc00", "#ff8800", "#ff4400", "#ff2200"];
         spark.style.background = colors[Math.floor(Math.random() * colors.length)];
 
-        // Glow effect
         spark.style.boxShadow = `
             0 0 8px ${spark.style.background},
             0 0 15px ${spark.style.background}
         `;
 
-        // Slight random spread
         const offsetX = (Math.random() - 0.5) * 20;
         const offsetY = (Math.random() - 0.5) * 20;
 
@@ -830,4 +826,5 @@ function createFireSparks(x, y) {
         window.addEventListener('load', init);
     </script>
 </body>
+
 </html>
